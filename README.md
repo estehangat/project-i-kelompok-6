@@ -1,11 +1,11 @@
 # Smart Gimbal System (Project I Kelompok 6)
 
 ```
-Rizki Arif Saifudin		  H1D023067
-Khafriza Diaz Permana 	H1D023072
-Muhammad Zaim Pahlevi	  H1D023073
-Daiva Paundra Gevano	  H1D023075
-Aditya Fathan Naufaldi	H1D023076
+Rizki Arif Saifudin     H1D023067
+Khafriza Diaz Permana   H1D023072
+Muhammad Zaim Pahlevi   H1D023073
+Daiva Paundra Gevano    H1D023075
+Aditya Fathan Naufaldi  H1D023076
 ```
 
 ## 📌 Deskripsi
